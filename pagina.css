@@ -1,0 +1,248 @@
+/* Variables actualizadas para Piura */
+:root {
+    --primary: rgb(255, 55, 55); /* Naranja tierra/sol */
+    --accent: rgb(211, 46, 46);  /* Amarillo intenso */
+    --light: #fef9f2;   /* Crema arena */
+    --dark: #2c3e50;    /* Azul medianoche (mar) */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body { line-height: 1.6; color: #333; background-color: var(--light); }
+
+/* Navegación */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+    background: var(--primary);
+    color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: bold;
+}
+
+/* Hero Section con imagen de Piura */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://urbania.pe/blog/wp-content/uploads/2025/01/imovelwebcomunicacaoltda_quintoandarperu_image_500.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 { font-size: 4rem; margin-bottom: 1rem; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+
+/* Contenedores y Grids */
+.container { padding: 80px 10%; }
+.section-title { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: var(--primary); }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); }
+.card-img { height: 200px; background-size: cover; background-position: center; }
+.card h3, .card p { padding: 15px; }
+
+/* Estilos extras */
+.dark-bg { background: var(--dark); color: white; padding: 60px 10%; }
+.hidden { display: none; }
+
+.btn-outline {
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    border: 2px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+footer { background: var(--dark); color: white; text-align: center; padding: 20px; }
+
+/* Curiosidades */
+.curiosidades-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.curiosidad-item {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+.curiosidad-item i { font-size: 2.5rem; color: var(--accent); margin-bottom: 15px; }
+
+/* Tabla */
+.tabla-container { overflow-x: auto; }
+.costos-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+.costos-table th, .costos-table td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+.costos-table th { background: var(--primary); color: white; }
+
+/* Newsletter */
+.newsletter {
+    background: var(--accent);
+    color: white;
+    text-align: center;
+    padding: 60px 10%;
+}
+.newsletter-form { margin-top: 20px; }
+.newsletter-form input { padding: 12px; width: 280px; border: none; border-radius: 5px; margin-bottom: 10px; }
+.newsletter-form button { padding: 12px 25px; background: var(--dark); color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+
+/* Recetas */
+.receta-box { padding: 20px; text-align: center; }
+.receta-thumb { width: 100%; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; }
+
+.hidden-info {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.5s ease-in-out;
+    background: #fdf2e9; /* Un color crema suave */
+    padding: 0 15px;
+    border-radius: 5px;
+    text-align: left; /* Para que la receta se lea mejor */
+    font-size: 0.9rem;
+}
+
+.hidden-info.show {
+    max-height: 500px; /* Aumentado para que quepa toda la receta */
+    padding: 15px;
+    margin-top: 10px;
+    border: 1px dashed var(--primary);
+}
+
+.bg-light { background-color: #f4f7f6; }
+
+/* Estilo para los botones de las tarjetas */
+.btn-more {
+    display: block;
+    width: 80%;
+    margin: 10px auto 20px;
+    padding: 10px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-more:hover {
+    background-color: var(--dark);
+}
+
+/* Modal - Fondo */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    backdrop-filter: blur(5px);
+}
+
+/* Modal - Caja Blanca */
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-header {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-body h2 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.modal-body ul {
+    list-style: none;
+    padding-top: 15px;
+}
+
+.modal-body li {
+    margin-bottom: 10px;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    z-index: 10;
+}

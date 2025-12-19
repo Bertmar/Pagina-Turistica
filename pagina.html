@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piura | Peru Travel</title>
+    <link rel="stylesheet" href="pagina.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">Piura</div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#lugares">Destinos</a></li>
+            <li><a href="#historia">Cultura</a></li>
+            <li><a href="#recetas">Gastronomía</a></li>
+            <li><a href="#planifica">Planifica</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Descubre Piura</h1>
+            <p>Tierra de algarrobos, playas infinitas y el mejor ceviche del mundo.</p>
+            <button onclick="scrollSection('lugares')">Empezar aventura</button>
+        </div>
+    </header>
+
+    <section id="lugares" class="container">
+        <h2 class="section-title">Lugares Imprescindibles</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=400&q=80')"></div>
+                <h3>Máncora</h3>
+                <button class="btn-more" onclick="abrirModal('modal-mancora')">Ver más</button>
+                <p>Paraíso del surf y el relax con sol asegurado todo el año.</p>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://www.peru.travel/Contenido/Atractivo/Imagen/es/563/1.1/Principal/catacaos.jpg')"></div>
+                <h3>Catacaos</h3>
+                <button class="btn-more" onclick="abrirModal('modal-catacaos')">Ver más</button>
+                <p>Centro artesanal famoso por su filigrana de plata y sombreros de paja toquilla.</p>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/34/d6/c4/caption.jpg?w=900&h=500&s=1')"></div>
+                <h3>Colán</h3>
+                <button class="btn-more" onclick="abrirModal('modal-colan')">Ver más</button>
+                <p>Playa de aguas esmeralda y casas coloniales construidas sobre pilotes.</p>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://www.rumbosdelperu.com/wp-content/uploads/2017/11/Playa-Cabo-Blanco-2-1.jpg')"></div>
+                <h3>Cabo Blanco</h3>
+                <button class="btn-more" onclick="abrirModal('modal-caboblanco')">Ver más</button>
+                <p>Mítico lugar de pesca de altura que inspiró a Ernest Hemingway.</p>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://larepublica.cronosmedia.glr.pe/original/2022/03/28/6244626803d1b043f16007a2.jpg')"></div>
+                <h3>Ayabaca</h3>
+                <button class="btn-more" onclick="abrirModal('modal-ayabaca')">Ver más</button>
+                <p>Clima de sierra, paisajes verdes y hogar del Señor Cautivo.</p>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://www.iirsanorte.com.pe/wp-content/uploads/2016/11/canchaque-banner.jpg')"></div>
+                <h3>Canchaque</h3>
+                <button class="btn-more" onclick="abrirModal('modal-canchaque')">Ver más</button>
+                <p>La "Suiza Piurana", famosa por sus cafetales y puentes colgantes.</p>
+            </div>
+        </div>
+
+        <div id="modal-mancora" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="cerrarModal('modal-mancora')">&times;</span>
+                    <div class="modal-header" style="background-image: url('https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=400&q=80')"></div>
+                    <div class="modal-body">
+                        <h2>Máncora: El Balneario del Norte</h2>
+                        <p>Ubicada en Talara, es la playa más famosa de Perú. Destaca por sus aguas tibias y olas perfectas para el surf y el kitesurf.</p>
+                        <ul>
+                            <li><strong>Atractivo:</strong> Avistamiento de ballenas jorobadas (Julio a Octubre).</li>
+                            <li><strong>Actividad:</strong> Nado con tortugas marinas en el muelle de El Ñuro.</li>
+                            <li><strong>Tip:</strong> Disfruta de la vida nocturna en la avenida principal.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="modal-catacaos" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="cerrarModal('modal-catacaos')">&times;</span>
+                    <div class="modal-header" style="background-image: url('https://www.peru.travel/Contenido/Atractivo/Imagen/es/563/1.1/Principal/catacaos.jpg')"></div>
+                    <div class="modal-body">
+                        <h2>Catacaos: Corazón de la Artesanía</h2>
+                        <p>Es el pueblo de los artesanos por excelencia. Famoso mundialmente por su delicada filigrana de plata y sus sombreros de paja toquilla.</p>
+                        <ul>
+                            <li><strong>Visita obligada:</strong> La Calle Comercio para compras de joyería.</li>
+                            <li><strong>Gastronomía:</strong> Prueba el "Ceviche de Mero" en las picanterías de la zona.</li>
+                            <li><strong>Dato:</strong> Su iglesia de San Juan Bautista es una réplica de la Capilla Sixtina.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="modal-colan" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="cerrarModal('modal-colan')">&times;</span>
+                    <div class="modal-header" style="background-image: url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/34/d6/c4/caption.jpg?w=900&h=500&s=1')"></div>
+                    <div class="modal-body">
+                        <h2>Colán: Mar Esmeralda</h2>
+                        <p>Conocida por sus casas construidas sobre pilotes de madera a la orilla del mar y su agua de color verde esmeralda.</p>
+                        <ul>
+                            <li><strong>Historia:</strong> Aquí se encuentra la Iglesia de San Lucas, la primera fundada por españoles en el Pacífico Sur.</li>
+                            <li><strong>Actividad:</strong> Paseos en cuatrimoto por las dunas cercanas.</li>
+                            <li><strong>Tip:</strong> No te pierdas el atardecer, es considerado uno de los mejores de la costa norte.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="modal-caboblanco" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="cerrarModal('modal-caboblanco')">&times;</span>
+                    <div class="modal-header" style="background-image: url('https://www.rumbosdelperu.com/wp-content/uploads/2017/11/Playa-Cabo-Blanco-2-1.jpg')"></div>
+                    <div class="modal-body">
+                        <h2>Cabo Blanco: El Merlín Negro</h2>
+                        <p>Este lugar fue el epicentro de la pesca mundial de altura. Ernest Hemingway se hospedó aquí mientras filmaba "El Viejo y el Mar".</p>
+                        <ul>
+                            <li><strong>Deporte:</strong> Surf extremo, hogar de la famosa ola "Panic Point".</li>
+                            <li><strong>Historia:</strong> Visita el Fishing Club, donde verás fotos históricas de récords mundiales de pesca.</li>
+                            <li><strong>Atractivo:</strong> La paz y tranquilidad de una caleta de pescadores tradicional.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="modal-ayabaca" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="cerrarModal('modal-ayabaca')">&times;</span>
+                    <div class="modal-header" style="background-image: url('https://larepublica.cronosmedia.glr.pe/original/2022/03/28/6244626803d1b043f16007a2.jpg')"></div>
+                    <div class="modal-body">
+                        <h2>Ayabaca: Fe y Paisajes de Sierra</h2>
+                        <p>Ubicada en la cordillera, ofrece un clima fresco y paisajes nubosos. Es el centro de peregrinación más importante del norte peruano.</p>
+                        <ul>
+                            <li><strong>Religión:</strong> Santuario del Señor Cautivo de Ayabaca (Fiesta central en Octubre).</li>
+                            <li><strong>Arqueología:</strong> Complejo Arqueológico de Aypate, el "Machu Picchu del Norte".</li>
+                            <li><strong>Naturaleza:</strong> Los bosques de neblina de Suyupampa.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="modal-canchaque" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="cerrarModal('modal-canchaque')">&times;</span>
+                    <div class="modal-header" style="background-image: url('https://www.iirsanorte.com.pe/wp-content/uploads/2016/11/canchaque-banner.jpg')"></div>
+                    <div class="modal-body">
+                        <h2>Canchaque: La Suiza Piurana</h2>
+                        <p>Un paraíso de montaña rodeado de cafetales y puentes colgantes. Ideal para el trekking y desconectarse de la ciudad.</p>
+                        <ul>
+                            <li><strong>Atractivo:</strong> Los Peroles, pozas naturales de agua cristalina excavadas en la roca.</li>
+                            <li><strong>Producto:</strong> El café de Canchaque es uno de los mejores de la región. Prueba también el "Mantecado".</li>
+                            <li><strong>Vistas:</strong> El mirador del cerro Huayanay para ver todo el valle.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section id="historia" class="dark-bg">
+        <div class="container">
+            <h2 class="section-title">Curiosidades de la Región</h2>
+            <div class="curiosidades-grid">
+                <div class="curiosidad-item">
+                    <i class="fas fa-sun"></i>
+                    <h4>Eterno Sol</h4>
+                    <p>Piura es la ciudad con mayor radiación solar de Perú. ¡Usa siempre bloqueador!</p>
+                </div>
+                <div class="curiosidad-item">
+                    <i class="fas fa-landmark"></i>
+                    <h4>San Miguel</h4>
+                    <p>Fue la primera ciudad fundada por los españoles en Sudamérica (1532).</p>
+                </div>
+                <div class="curiosidad-item">
+                    <i class="fas fa-fish"></i>
+                    <h4>Cuna del Ceviche</h4>
+                    <p>El limón de Chulucanas es el secreto del sabor único de nuestro plato bandera.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recetas" class="container bg-light">
+        <h2 class="section-title">Sabores de Piura</h2>
+        <div class="grid">
+            <div class="receta-box card">
+                <img src="https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?auto=format&fit=crop&w=300&q=80" alt="Ceviche" class="receta-thumb">
+                <h3>Ceviche Piurano</h3>
+                <p><strong>Ingrediente clave:</strong> Zarandaja y limón de Chulucanas.</p>
+                <button class="btn-outline" onclick="toggleReceta('receta1')">Ver Receta</button>
+                <div id="receta1" class="hidden-info">
+                    <p><strong>Ingredientes:</strong> Pescado fresco (Mero u Ojo de Uva), limones de Chulucanas, ají limo, cebolla roja, sal y zarandaja sancochada.</p>
+                    <p><strong>Preparación:</strong> Corta el pescado en cubos y ponle sal inmediatamente. Añade el ají limo picado. Exprime los limones al momento (sin apretar mucho para evitar el amargor de la cáscara). Mezcla, añade la cebolla en plumas y sirve con abundante zarandaja, camote y choclo.</p>
+                </div>
+            </div>
+            <div class="receta-box card">
+                <img src="data:image/jpeg;base64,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" alt="Ceviche" class="receta-thumb">
+                <h3>Seco de Chabelo</h3>
+                <p><strong>Ingrediente clave:</strong> Plátano verde y cecina.</p>
+                <button class="btn-outline" onclick="toggleReceta('receta2')">Ver Receta</button>
+                <div id="receta2" class="hidden-info">
+                    <p><strong>Ingredientes:</strong> Plátanos verdes, cecina (carne seca), chicha de jora, cebolla, tomate, ají panca y culantro.</p>
+                    <p><strong>Preparación:</strong> Fríe trozos de plátano verde y luegomájalos (aplástalos) groseramente. En una sartén, saltea la cebolla, el tomate y el ají. Añade la cecina picada y el plátano majado. El secreto es humedecer todo con un chorro de chicha de jora y terminar con culantro fresco. ¡No es seco, es jugoso!</p>
+                </div>
+            </div>
+            <div class="receta-box card">
+                <img src="data:image/jpeg;base64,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" alt="Ceviche" class="receta-thumb">
+                <h3>Malarrabia</h3>
+                <p><strong>Ingrediente clave:</strong> Queso de cabra y plátano maduro.</p>
+                <button class="btn-outline" onclick="toggleReceta('receta3')">Ver Receta</button>
+                <div id="receta3" class="hidden-info">
+                    <p><strong>Ingredientes:</strong> Plátanos muy maduros (amarillos/negros), queso fresco de cabra, cebolla, ajo, ají amarillo y aceite de color (achote).</p>
+                    <p><strong>Preparación:</strong> Sancocha los plátanos con cáscara, pélalos y aplástalos. Haz un aderezo de cebolla, ajo y ají amarillo con achote. Mezcla el puré de plátano con el aderezo y añade el queso de cabra en cubitos hasta que se derrita ligeramente. Se sirve tradicionalmente los viernes con arroz, frijoles y un sudado de pescado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="planifica" class="container">
+        <h2 class="section-title">Presupuesto Estimado</h2>
+        <div class="tabla-container">
+            <table class="costos-table">
+                <thead>
+                    <tr>
+                        <th>Categoría</th>
+                        <th>Descripción</th>
+                        <th>Precio (Soles)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hospedaje</td>
+                        <td>Hostal en Máncora / Hotel Piura</td>
+                        <td>S/ 60 - S/ 250</td>
+                    </tr>
+                    <tr>
+                        <td>Alimentación</td>
+                        <td>Menú local o Picantería</td>
+                        <td>S/ 15 - S/ 60</td>
+                    </tr>
+                    <tr>
+                        <td>Tour</td>
+                        <td>Catacaos o Nado con Tortugas</td>
+                        <td>S/ 40 - S/ 120</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="experiencias" class="container bg-light">
+        <h2 class="section-title">Experiencias</h2>
+        <div id="testimonio-container" class="card" style="padding: 40px; text-align: center;">
+            <p class="testimonio">"¡Gua! El ceviche de Piura no tiene comparación alguna."</p>
+            <span class="autor">- Pedro R.</span>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <h3>¿Quieres viajar a Piura?</h3>
+        <p>Recibe las mejores ofertas para volar al norte.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('¡Gua churre! Pronto recibirás novedades.');">
+            <input type="email" placeholder="Tu correo electrónico..." required>
+            <button type="submit">Suscribirme</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Peru Travel</p>
+    </footer>
+
+    <script src="pagina.js"></script>
+</body>
+</html>
